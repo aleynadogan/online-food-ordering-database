@@ -1,7 +1,7 @@
 # Online Yemek Sipariş Sistemi Veritabanı
 
 ## Proje Hakkında
-Bu proje, online yemek sipariş sisteminin veritabanı altyapısını oluşturmak amacıyla geliştirilmiş bir grup projesidir.
+Bu proje, online yemek sipariş sitelerinin çalışma mantığından ilham alınarak geliştirilmiş bir veritabanı grup projesidir.
 
 ## Kullanılan Teknolojiler
 - MySQL
@@ -9,19 +9,39 @@ Bu proje, online yemek sipariş sisteminin veritabanı altyapısını oluşturma
 - phpMyAdmin
 
 ## Projenin Özellikleri
-- Müşteri bilgilerinin yönetilmesi
-- Restoran ve menü bilgilerinin tutulması
-- Sipariş ve ödeme işlemlerinin yönetilmesi
-- Kurye bilgilerinin yönetilmesi
-- Kampanya sisteminin oluşturulması
-- Tablolar arası ilişkilerin kurulması
+- Müşteri ve adres yönetimi
+- Restoran ve menü yönetimi
+- Sipariş ve ödeme işlemleri
+- Kurye yönetimi
+- Kampanya ve indirim sistemi
+- Sepet ve favori işlemleri
+- İlişkisel veritabanı tasarımı
 - Primary Key ve Foreign Key kullanımı
+- JOIN, GROUP BY ve alt sorgular
+- Stored Procedure, Trigger ve View örnekleri
 
 ## Proje Dosyaları
-- `online_yemek_db.sql`: Veritabanı yapısını, tablo ilişkilerini ve örnek kayıtları içeren SQL dosyası.
+
+| Dosya | Açıklama |
+|---|---|
+| online_yemek_db.sql | Veritabanı yapısı ve örnek veriler |
+| queries.sql | SQL sorguları |
+| stored_procedures.sql | Saklı yordam örnekleri |
+| triggers.sql | Tetikleyici örnekleri |
+| views.sql | Veritabanı görünümleri |
+| er_diagram.png | ER diyagramı |
+
+## ER Diyagramı
+
+![ER Diyagramı](er_diagram.png)
 
 ## Projenin Amacı
-İlişkisel veritabanı tasarımı, SQL sorguları ve veri yönetimi konularında uygulamalı deneyim kazanmak.
+İlişkisel veritabanı tasarımı, SQL sorguları, veri analizi ve veri yönetimi konularında uygulamalı deneyim kazanmak.
 
-## Not
-Projede kullanılan örnek kişisel bilgiler eğitim amacıyla kurgusal olarak oluşturulmuştur.
+## Notlar
+- Proje eğitim amacıyla geliştirilmiştir.
+- Örnek kişisel bilgiler kurgusaldır.
+- Ek SQL dosyaları proje raporundan hazırlanmıştır.
+- Rapor ile SQL dışa aktarımı arasında tablo farklılıkları bulunmaktadır.
+- Ek SQL kodlarının mevcut veritabanıyla uyumluluğu henüz test edilmemiştir.
+- Eski şifreyi kaydeden tetikleyici güvenlik nedeniyle devre dışı bırakılmıştır.
